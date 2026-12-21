@@ -3,285 +3,224 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VHR Connect — Mạng lưới Nhân sự & Cơ hội nghề nghiệp</title>
-<meta name="description" content="VHR Connect kết nối HR Freelancer, Recruiter và Talent Sourcer với cơ hội nghề nghiệp hàng đầu Việt Nam.">
+<title>VHR Connect — Mạng lưới Nhân sự &amp; Cơ hội nghề nghiệp</title>
+<meta name="description" content="VHR Connect kết nối HR Freelancer, Recruiter và Talent Sourcer với dự án tuyển dụng, doanh nghiệp và cộng đồng nhân sự Việt Nam.">
+<meta name="theme-color" content="#FFF4E6">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/team.webp" type="image/webp">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<svg width="0" height="0" class="sprite" aria-hidden="true">
+  <defs>
+    <symbol id="i-tuyen-dung" viewBox="0 0 64 64"><rect x="7" y="20" width="50" height="34" rx="6"/><path d="M23 20v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4M7 35h18M39 35h18"/><rect x="25" y="30" width="14" height="10" rx="3" fill="#FF6A00"/></symbol>
+    <symbol id="i-tim-ung-vien" viewBox="0 0 64 64"><circle cx="27" cy="27" r="19"/><path d="M41 41l15 15"/><circle cx="27" cy="19.5" r="4.8" fill="#FF6A00"/><path d="M17 37.5a10 9 0 0 1 20 0"/></symbol>
+    <symbol id="i-su-kien" viewBox="0 0 64 64"><rect x="8" y="13" width="48" height="43" rx="6"/><path d="M8 27h48M21 7v11M43 7v11"/><rect x="33" y="36" width="13" height="11" rx="2.5" fill="#FF6A00"/><path d="M19 37h5M19 46h5"/></symbol>
+    <symbol id="i-ket-noi" viewBox="0 0 64 64"><rect x="5" y="23" width="32" height="18" rx="9"/><path d="M27 32a9 9 0 0 1 9-9h14a9 9 0 0 1 0 18H36" stroke="#FF6A00"/></symbol>
+    <symbol id="i-hoc-hoi" viewBox="0 0 64 64"><path d="M32 12L4 25l28 13 28-13z" fill="#FF6A00"/><path d="M15 31v13c0 5 8 9 17 9s17-4 17-9V31M60 25v16"/></symbol>
+    <symbol id="i-freelancer" viewBox="0 0 64 64"><rect x="12" y="12" width="40" height="29" rx="4"/><path d="M4 50h56l-3 5H7z"/><path d="M32 33.5s-9-5.2-9-10.8a4.7 4.7 0 0 1 9-2 4.7 4.7 0 0 1 9 2c0 5.6-9 10.8-9 10.8z" fill="#FF6A00" stroke-width="2.5"/></symbol>
+    <symbol id="i-doanh-nghiep" viewBox="0 0 64 64"><path d="M6 56h52M12 56V14a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v42M36 28h12a4 4 0 0 1 4 4v24M20 20h8M20 30h8M44 38v0M44 47v0"/><path d="M19 56V43a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v13z" fill="#FF6A00"/></symbol>
+    <symbol id="i-cong-dong" viewBox="0 0 64 64"><circle cx="32" cy="20" r="8" fill="#FF6A00"/><path d="M18 52v-5a14 14 0 0 1 28 0v5z"/><circle cx="12" cy="27" r="5.5"/><path d="M4 50v-3a9 9 0 0 1 9-9"/><circle cx="52" cy="27" r="5.5"/><path d="M60 50v-3a9 9 0 0 0-9-9"/></symbol>
+    <symbol id="i-co-hoi" viewBox="0 0 64 64"><path d="M22 37l-6 20 16-8 16 8-6-20"/><circle cx="32" cy="23" r="17"/><path d="M32 13l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2 1.2-6.8-5-4.9 6.9-1z" fill="#FF6A00" stroke-width="2"/></symbol>
+    <symbol id="i-chia-se" viewBox="0 0 64 64"><path d="M13 10h38a6 6 0 0 1 6 6v22a6 6 0 0 1-6 6H31L19 55V44h-6a6 6 0 0 1-6-6V16a6 6 0 0 1 6-6z"/><g stroke="none" fill="#FF6A00"><circle cx="20" cy="27" r="3.8"/><circle cx="32" cy="27" r="3.8"/><circle cx="44" cy="27" r="3.8"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="M3 7l9 6.5L21 7"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.8 6 3.8 9.5s-1.2 6.7-3.8 9.5c-2.6-2.8-3.8-6-3.8-9.5S9.4 5.3 12 2.5z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="4"/><path d="M7.5 10.5v6M7.5 7.5v.01M11.5 16.5v-6M11.5 13a2.5 2.5 0 0 1 5 0v3.5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.4-4.4A8.5 8.5 0 1 1 20.5 11.5z"/></symbol>
+  </defs>
+</svg>
+
 <header class="header" id="header">
   <div class="container header-inner">
-    <a href="#" class="header-logo" aria-label="VHR Connect">
-      <svg viewBox="-32 -55.5 903.16 182.5" xmlns="http://www.w3.org/2000/svg" class="logo-svg"><path d="M-5.84 27.99C3.31 30.04 6.96 34.79 8.71 38.85C10.46 42.92 11.58 47.29 14.08 53.25C16.59 59.21 20.16 66.55 25.81 73.79C31.46 81.03 39.39 88.06 49.4 92.16C59.42 96.26 71.02 97.23 83.9 95A1 1 0 0 0 84.1 93C72.18 88.37 65.22 81.98 60.71 75.95C56.19 69.92 53.63 64.06 50.61 57.83C47.59 51.59 44.31 44.89 39.58 38.42C34.85 31.94 28.36 25.5 19.9 22.56C11.44 19.61 2.29 21.16 -6.16 26.01A1 1 0 0 0 -5.84 27.99Z" fill="#FF6A00"/><path d="M72.46 81.14C75.69 74.84 78.37 68.48 80.79 62.38C83.22 56.27 85.39 50.41 87.57 44.96C89.75 39.51 91.91 34.47 94.53 29.68C97.14 24.9 100.22 20.31 104.82 15.89C109.42 11.46 115.63 7.25 124.11 3.99A1 1 0 0 0 123.89 2.01C116.53 1 109.62 1.01 103.08 2.12C96.54 3.23 90.4 5.46 84.88 8.62C79.35 11.77 74.47 15.82 70.28 20.33C66.08 24.84 62.56 29.79 59.55 34.84C56.54 39.89 54.03 45.04 51.8 50.06C53.34 53.09 54.95 56.57 56.53 59.9C58.1 63.22 59.62 66.39 61.57 69.62C63.53 72.84 65.95 76.16 69.61 79.45Z" fill="#0B1F44"/><path d="M7.5 4A12.5 12.5 0 1 1 32.5 4A12.5 12.5 0 1 1 7.5 4Z" fill="#FF6A00"/><path d="M77.5 -18A12.5 12.5 0 1 1 102.5 -18A12.5 12.5 0 1 1 77.5 -18Z" fill="#0B1F44"/><path d="M190.29 100L190.29 66.86L157.6 66.86L157.6 100L133.54 100L133.54 15L157.6 15L157.6 46.89L190.29 46.89L190.29 15L214.35 15L214.35 100L190.29 100ZM228.41 100L228.41 15L266.35 15Q284.99 15 295.01 23.41Q305.02 31.83 305.02 46.42Q305.02 56.06 300.41 63.04Q296.08 69.6 288.31 73.27L306.73 100L280.95 100L265.54 77.42L252.47 77.42L252.47 100L228.41 100ZM252.47 58.86L265.78 58.86Q273.31 58.86 277.03 55.55Q280.75 52.24 280.75 46.42Q280.75 40.56 277.03 37.27Q273.31 33.97 265.78 33.97L252.47 33.97L252.47 58.86Z" fill="#0B1F44"/><path d="M386.5 101.2Q376.72 101.2 368.41 97.98Q360.1 94.77 353.99 88.87Q347.88 82.97 344.46 75Q341.05 67.02 341.05 57.5Q341.05 47.98 344.46 40Q347.88 32.03 354.04 26.13Q360.21 20.23 368.52 17.02Q376.83 13.8 386.61 13.8Q397 13.8 405.65 17.38Q414.3 20.95 420.19 27.94L410.03 37.64Q405.42 32.59 399.7 30.09Q393.98 27.58 387.32 27.58Q380.72 27.58 375.17 29.78Q369.62 31.97 365.53 35.98Q361.44 39.99 359.19 45.47Q356.94 50.95 356.94 57.5Q356.94 64.05 359.19 69.53Q361.44 75.01 365.53 79.02Q369.62 83.03 375.17 85.22Q380.72 87.42 387.32 87.42Q393.98 87.42 399.7 84.91Q405.42 82.41 410.03 77.25L420.19 86.95Q414.3 93.92 405.65 97.56Q397 101.2 386.5 101.2ZM459.07 100.79Q449.09 100.79 441.29 96.52Q433.48 92.24 428.98 84.72Q424.47 77.19 424.47 67.56Q424.47 57.81 429 50.35Q433.52 42.9 441.28 38.63Q449.05 34.37 459.07 34.37Q469.09 34.37 476.92 38.63Q484.75 42.88 489.21 50.33Q493.67 57.78 493.67 67.56Q493.67 77.23 489.22 84.74Q484.78 92.24 476.91 96.52Q469.04 100.79 459.07 100.79ZM459.07 87.88Q464.64 87.88 468.97 85.42Q473.31 82.96 475.82 78.34Q478.34 73.73 478.34 67.56Q478.34 61.3 475.82 56.75Q473.31 52.21 468.97 49.75Q464.64 47.29 459.12 47.29Q453.6 47.29 449.27 49.75Q444.94 52.21 442.37 56.75Q439.8 61.3 439.8 67.56Q439.8 73.73 442.37 78.34Q444.94 82.96 449.26 85.42Q453.59 87.88 459.07 87.88ZM505.22 100L505.22 35.16L519.7 35.16L519.7 43.48Q522.64 39.95 526.99 37.71Q533.5 34.37 541.95 34.37Q549.81 34.37 555.9 37.42Q561.99 40.46 565.52 46.75Q569.05 53.05 569.05 62.85L569.05 100L553.87 100L553.87 64.84Q553.87 56.22 549.83 51.97Q545.8 47.72 538.44 47.72Q533.11 47.72 528.99 49.89Q524.88 52.07 522.64 56.35Q520.4 60.64 520.4 67.21L520.4 100L505.22 100ZM585.4 100L585.4 35.16L599.87 35.16L599.87 43.48Q602.82 39.95 607.17 37.71Q613.68 34.37 622.13 34.37Q629.99 34.37 636.08 37.42Q642.17 40.46 645.7 46.75Q649.23 53.05 649.23 62.85L649.23 100L634.05 100L634.05 64.84Q634.05 56.22 630.01 51.97Q625.97 47.72 618.62 47.72Q613.29 47.72 609.17 49.89Q605.06 52.07 602.82 56.35Q600.58 60.64 600.58 67.21L600.58 100L585.4 100ZM696.01 100.79Q685.24 100.79 677.15 96.51Q669.05 92.23 664.6 84.71Q660.15 77.2 660.15 67.57Q660.15 57.92 664.49 50.41Q668.82 42.9 676.43 38.64Q684.04 34.37 693.67 34.37Q703.19 34.37 710.61 38.52Q718.03 42.67 722.27 50.22Q726.52 57.76 726.52 68Q726.52 68.93 726.45 70.16Q726.38 71.39 726.26 72.42L675.4 72.42Q676.02 75.8 677.69 78.62Q680.34 83.08 685.19 85.55Q690.04 88.02 696.44 88.02Q701.9 88.02 706.25 86.28Q710.6 84.53 713.98 80.94L722.18 90.32Q717.74 95.43 711.11 98.11Q704.49 100.79 696.01 100.79ZM675.28 62.36L712.1 62.36Q711.65 58.72 709.96 55.72Q707.56 51.46 703.39 49.04Q699.22 46.62 693.7 46.62Q688.19 46.62 683.95 49.04Q679.72 51.46 677.38 55.77Q675.78 58.72 675.28 62.36ZM767.78 100.79Q757.63 100.79 749.67 96.53Q741.7 92.26 737.19 84.75Q732.68 77.23 732.68 67.57Q732.68 57.81 737.19 50.36Q741.7 42.9 749.67 38.64Q757.63 34.37 767.78 34.37Q777.28 34.37 784.52 38.22Q791.77 42.07 795.47 49.5L783.84 56.35Q780.93 51.73 776.74 49.51Q772.55 47.29 767.66 47.29Q762.08 47.29 757.62 49.75Q753.16 52.21 750.59 56.75Q748.01 61.3 748.01 67.57Q748.01 73.85 750.59 78.4Q753.16 82.96 757.62 85.42Q762.08 87.88 767.66 87.88Q772.55 87.88 776.74 85.71Q780.93 83.54 783.84 78.82L795.47 85.67Q791.77 92.99 784.52 96.89Q777.28 100.79 767.78 100.79ZM829.99 100.79Q819.34 100.79 813.49 95.28Q807.63 89.78 807.63 79.01L807.63 47.27L797.05 47.27L797.05 35.16L807.63 35.16L807.63 20.86L822.81 20.86L822.81 35.16L840.22 35.16L840.22 47.27L822.81 47.27L822.81 78.67Q822.81 83.29 825.19 85.83Q827.57 88.38 831.9 88.38Q836.9 88.38 840.32 85.71L844.65 96.53Q841.92 98.67 838.01 99.73Q834.11 100.79 829.99 100.79Z" fill="#0B1F44"/></svg>
-    </a>
-    <nav class="nav" id="nav">
-      <a href="#about" class="nav-link">Về VHR Connect</a>
-      <a href="#audience" class="nav-link">Dành cho ai</a>
-      <a href="#opportunities" class="nav-link">Cơ hội</a>
-      <a href="#contact" class="nav-link">Liên hệ</a>
+    <a href="#top" class="brand" aria-label="VHR Connect — Trang chủ"><img src="img/logo.svg" alt="VHR Connect" width="160" height="32"></a>
+    <nav class="nav" id="nav" aria-label="Điều hướng chính">
+      <a href="#about">Về VHR Connect</a>
+      <a href="#audience">Dành cho ai</a>
+      <a href="#opportunities">Cơ hội</a>
+      <a href="#contact" class="nav-cta">Liên hệ</a>
     </nav>
-    <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
+    <button class="menu-btn" id="menu-btn" aria-label="Mở menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
   </div>
 </header>
 
-<main>
+<main id="top">
 
-<section class="hero" id="hero">
-  <div class="hero-bg">
-    <svg class="hero-wave" viewBox="0 0 1920 1080" preserveAspectRatio="none"><path d="M576 1080C1113.6 1058.4 1267.2 540 1920 388.8V1080Z" fill="#FF6A00" opacity="0.08"/><path d="M0 864C499.2 799.2 729.6 1080 1190.4 1026S1689.6 820.8 1920 756V1080H0Z" fill="#0B1F44" opacity="0.05"/></svg>
-  </div>
-  <div class="container hero-content">
-    <div class="hero-text">
-      <div class="hero-logo-wrap">
-        <svg viewBox="-32 -55.5 903.16 266.13" xmlns="http://www.w3.org/2000/svg" class="hero-logo-svg"><path d="M-5.84 27.99C3.31 30.04 6.96 34.79 8.71 38.85C10.46 42.92 11.58 47.29 14.08 53.25C16.59 59.21 20.16 66.55 25.81 73.79C31.46 81.03 39.39 88.06 49.4 92.16C59.42 96.26 71.02 97.23 83.9 95A1 1 0 0 0 84.1 93C72.18 88.37 65.22 81.98 60.71 75.95C56.19 69.92 53.63 64.06 50.61 57.83C47.59 51.59 44.31 44.89 39.58 38.42C34.85 31.94 28.36 25.5 19.9 22.56C11.44 19.61 2.29 21.16 -6.16 26.01A1 1 0 0 0 -5.84 27.99Z" fill="#FF6A00"/><path d="M72.46 81.14C75.69 74.84 78.37 68.48 80.79 62.38C83.22 56.27 85.39 50.41 87.57 44.96C89.75 39.51 91.91 34.47 94.53 29.68C97.14 24.9 100.22 20.31 104.82 15.89C109.42 11.46 115.63 7.25 124.11 3.99A1 1 0 0 0 123.89 2.01C116.53 1 109.62 1.01 103.08 2.12C96.54 3.23 90.4 5.46 84.88 8.62C79.35 11.77 74.47 15.82 70.28 20.33C66.08 24.84 62.56 29.79 59.55 34.84C56.54 39.89 54.03 45.04 51.8 50.06C53.34 53.09 54.95 56.57 56.53 59.9C58.1 63.22 59.62 66.39 61.57 69.62C63.53 72.84 65.95 76.16 69.61 79.45Z" fill="#fff"/><path d="M7.5 4A12.5 12.5 0 1 1 32.5 4A12.5 12.5 0 1 1 7.5 4Z" fill="#FF6A00"/><path d="M77.5 -18A12.5 12.5 0 1 1 102.5 -18A12.5 12.5 0 1 1 77.5 -18Z" fill="#fff"/><path d="M190.29 100L190.29 66.86L157.6 66.86L157.6 100L133.54 100L133.54 15L157.6 15L157.6 46.89L190.29 46.89L190.29 15L214.35 15L214.35 100L190.29 100ZM228.41 100L228.41 15L266.35 15Q284.99 15 295.01 23.41Q305.02 31.83 305.02 46.42Q305.02 56.06 300.41 63.04Q296.08 69.6 288.31 73.27L306.73 100L280.95 100L265.54 77.42L252.47 77.42L252.47 100L228.41 100ZM252.47 58.86L265.78 58.86Q273.31 58.86 277.03 55.55Q280.75 52.24 280.75 46.42Q280.75 40.56 277.03 37.27Q273.31 33.97 265.78 33.97L252.47 33.97L252.47 58.86Z" fill="#fff"/><path d="M386.5 101.2Q376.72 101.2 368.41 97.98Q360.1 94.77 353.99 88.87Q347.88 82.97 344.46 75Q341.05 67.02 341.05 57.5Q341.05 47.98 344.46 40Q347.88 32.03 354.04 26.13Q360.21 20.23 368.52 17.02Q376.83 13.8 386.61 13.8Q397 13.8 405.65 17.38Q414.3 20.95 420.19 27.94L410.03 37.64Q405.42 32.59 399.7 30.09Q393.98 27.58 387.32 27.58Q380.72 27.58 375.17 29.78Q369.62 31.97 365.53 35.98Q361.44 39.99 359.19 45.47Q356.94 50.95 356.94 57.5Q356.94 64.05 359.19 69.53Q361.44 75.01 365.53 79.02Q369.62 83.03 375.17 85.22Q380.72 87.42 387.32 87.42Q393.98 87.42 399.7 84.91Q405.42 82.41 410.03 77.25L420.19 86.95Q414.3 93.92 405.65 97.56Q397 101.2 386.5 101.2ZM459.07 100.79Q449.09 100.79 441.29 96.52Q433.48 92.24 428.98 84.72Q424.47 77.19 424.47 67.56Q424.47 57.81 429 50.35Q433.52 42.9 441.28 38.63Q449.05 34.37 459.07 34.37Q469.09 34.37 476.92 38.63Q484.75 42.88 489.21 50.33Q493.67 57.78 493.67 67.56Q493.67 77.23 489.22 84.74Q484.78 92.24 476.91 96.52Q469.04 100.79 459.07 100.79ZM459.07 87.88Q464.64 87.88 468.97 85.42Q473.31 82.96 475.82 78.34Q478.34 73.73 478.34 67.56Q478.34 61.3 475.82 56.75Q473.31 52.21 468.97 49.75Q464.64 47.29 459.12 47.29Q453.6 47.29 449.27 49.75Q444.94 52.21 442.37 56.75Q439.8 61.3 439.8 67.56Q439.8 73.73 442.37 78.34Q444.94 82.96 449.26 85.42Q453.59 87.88 459.07 87.88ZM505.22 100L505.22 35.16L519.7 35.16L519.7 43.48Q522.64 39.95 526.99 37.71Q533.5 34.37 541.95 34.37Q549.81 34.37 555.9 37.42Q561.99 40.46 565.52 46.75Q569.05 53.05 569.05 62.85L569.05 100L553.87 100L553.87 64.84Q553.87 56.22 549.83 51.97Q545.8 47.72 538.44 47.72Q533.11 47.72 528.99 49.89Q524.88 52.07 522.64 56.35Q520.4 60.64 520.4 67.21L520.4 100L505.22 100ZM585.4 100L585.4 35.16L599.87 35.16L599.87 43.48Q602.82 39.95 607.17 37.71Q613.68 34.37 622.13 34.37Q629.99 34.37 636.08 37.42Q642.17 40.46 645.7 46.75Q649.23 53.05 649.23 62.85L649.23 100L634.05 100L634.05 64.84Q634.05 56.22 630.01 51.97Q625.97 47.72 618.62 47.72Q613.29 47.72 609.17 49.89Q605.06 52.07 602.82 56.35Q600.58 60.64 600.58 67.21L600.58 100L585.4 100ZM696.01 100.79Q685.24 100.79 677.15 96.51Q669.05 92.23 664.6 84.71Q660.15 77.2 660.15 67.57Q660.15 57.92 664.49 50.41Q668.82 42.9 676.43 38.64Q684.04 34.37 693.67 34.37Q703.19 34.37 710.61 38.52Q718.03 42.67 722.27 50.22Q726.52 57.76 726.52 68Q726.52 68.93 726.45 70.16Q726.38 71.39 726.26 72.42L675.4 72.42Q676.02 75.8 677.69 78.62Q680.34 83.08 685.19 85.55Q690.04 88.02 696.44 88.02Q701.9 88.02 706.25 86.28Q710.6 84.53 713.98 80.94L722.18 90.32Q717.74 95.43 711.11 98.11Q704.49 100.79 696.01 100.79ZM675.28 62.36L712.1 62.36Q711.65 58.72 709.96 55.72Q707.56 51.46 703.39 49.04Q699.22 46.62 693.7 46.62Q688.19 46.62 683.95 49.04Q679.72 51.46 677.38 55.77Q675.78 58.72 675.28 62.36ZM767.78 100.79Q757.63 100.79 749.67 96.53Q741.7 92.26 737.19 84.75Q732.68 77.23 732.68 67.57Q732.68 57.81 737.19 50.36Q741.7 42.9 749.67 38.64Q757.63 34.37 767.78 34.37Q777.28 34.37 784.52 38.22Q791.77 42.07 795.47 49.5L783.84 56.35Q780.93 51.73 776.74 49.51Q772.55 47.29 767.66 47.29Q762.08 47.29 757.62 49.75Q753.16 52.21 750.59 56.75Q748.01 61.3 748.01 67.57Q748.01 73.85 750.59 78.4Q753.16 82.96 757.62 85.42Q762.08 87.88 767.66 87.88Q772.55 87.88 776.74 85.71Q780.93 83.54 783.84 78.82L795.47 85.67Q791.77 92.99 784.52 96.89Q777.28 100.79 767.78 100.79ZM829.99 100.79Q819.34 100.79 813.49 95.28Q807.63 89.78 807.63 79.01L807.63 47.27L797.05 47.27L797.05 35.16L807.63 35.16L807.63 20.86L822.81 20.86L822.81 35.16L840.22 35.16L840.22 47.27L822.81 47.27L822.81 78.67Q822.81 83.29 825.19 85.83Q827.57 88.38 831.9 88.38Q836.9 88.38 840.32 85.71L844.65 96.53Q841.92 98.67 838.01 99.73Q834.11 100.79 829.99 100.79Z" fill="#fff"/></svg>
-      </div>
-      <p class="hero-tagline">Nền tảng kết nối dành riêng cho cộng đồng Nhân sự Việt Nam — nơi HR Freelancer, Recruiter và Talent Sourcer tìm thấy cơ hội phù hợp.</p>
+<section class="hero">
+  <div class="hero-pattern" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="chip"><span class="chip-dot"></span>Cộng đồng dành riêng cho người làm Nhân sự</p>
+      <h1 class="hero-logo"><img src="img/logo-tagline.svg" alt="VHR Connect — Mạng lưới Nhân sự &amp; Cơ hội nghề nghiệp" width="903" height="266"></h1>
+      <p class="hero-lead">Nơi <strong>HR Freelancer</strong>, <strong>Recruiter</strong> và <strong>Talent Sourcer</strong> gặp nhau, chia sẻ kinh nghiệm và nhận những dự án tuyển dụng phù hợp.</p>
       <div class="hero-actions">
-        <a href="#contact" class="btn btn-primary">Liên hệ ngay</a>
-        <a href="#about" class="btn btn-outline">Tìm hiểu thêm</a>
+        <a href="#contact" class="btn btn-primary">Liên hệ ngay<svg class="ico-sm"><use href="#i-arrow"/></svg></a>
+        <a href="#audience" class="btn btn-ghost">Bạn thuộc nhóm nào?</a>
       </div>
     </div>
-    <div class="hero-visual">
-      <div class="hero-icon-big">
-        <svg viewBox="-32 -55.5 182 180.5" xmlns="http://www.w3.org/2000/svg"><path d="M-5.84 27.99C3.31 30.04 6.96 34.79 8.71 38.85C10.46 42.92 11.58 47.29 14.08 53.25C16.59 59.21 20.16 66.55 25.81 73.79C31.46 81.03 39.39 88.06 49.4 92.16C59.42 96.26 71.02 97.23 83.9 95A1 1 0 0 0 84.1 93C72.18 88.37 65.22 81.98 60.71 75.95C56.19 69.92 53.63 64.06 50.61 57.83C47.59 51.59 44.31 44.89 39.58 38.42C34.85 31.94 28.36 25.5 19.9 22.56C11.44 19.61 2.29 21.16 -6.16 26.01A1 1 0 0 0 -5.84 27.99Z" fill="#FF6A00"/><path d="M72.46 81.14C75.69 74.84 78.37 68.48 80.79 62.38C83.22 56.27 85.39 50.41 87.57 44.96C89.75 39.51 91.91 34.47 94.53 29.68C97.14 24.9 100.22 20.31 104.82 15.89C109.42 11.46 115.63 7.25 124.11 3.99A1 1 0 0 0 123.89 2.01C116.53 1 109.62 1.01 103.08 2.12C96.54 3.23 90.4 5.46 84.88 8.62C79.35 11.77 74.47 15.82 70.28 20.33C66.08 24.84 62.56 29.79 59.55 34.84C56.54 39.89 54.03 45.04 51.8 50.06C53.34 53.09 54.95 56.57 56.53 59.9C58.1 63.22 59.62 66.39 61.57 69.62C63.53 72.84 65.95 76.16 69.61 79.45Z" fill="#fff"/><path d="M7.5 4A12.5 12.5 0 1 1 32.5 4A12.5 12.5 0 1 1 7.5 4Z" fill="#FF6A00"/><path d="M77.5 -18A12.5 12.5 0 1 1 102.5 -18A12.5 12.5 0 1 1 77.5 -18Z" fill="#fff"/></svg>
-      </div>
-      <div class="hero-floating-cards">
-        <div class="float-card fc-1">
-          <svg viewBox="0 0 64 64" width="32" height="32" fill="none" stroke="#0B1F44" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="20" r="8" fill="#FF6A00"/><path d="M18 52v-5a14 14 0 0 1 28 0v5z"/><circle cx="12" cy="27" r="5.5"/><path d="M4 50v-3a9 9 0 0 1 9-9"/><circle cx="52" cy="27" r="5.5"/><path d="M60 50v-3a9 9 0 0 0-9-9"/></svg>
-          <span>Cộng đồng</span>
-        </div>
-        <div class="float-card fc-2">
-          <svg viewBox="0 0 64 64" width="32" height="32" fill="none" stroke="#0B1F44" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="23" width="32" height="18" rx="9"/><path d="M27 32a9 9 0 0 1 9-9h14a9 9 0 0 1 0 18H36" stroke="#FF6A00"/></svg>
-          <span>Kết nối</span>
-        </div>
-        <div class="float-card fc-3">
-          <svg viewBox="0 0 64 64" width="32" height="32" fill="none" stroke="#0B1F44" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 37l-6 20 16-8 16 8-6-20"/><circle cx="32" cy="23" r="17"/><path d="M32 13l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2 1.2-6.8-5-4.9 6.9-1z" fill="#FF6A00" stroke-width="2"/></svg>
-          <span>Cơ hội</span>
-        </div>
-      </div>
+    <div class="hero-art">
+      <div class="hero-blob" aria-hidden="true"></div>
+      <img src="img/team.webp" alt="Ba nhân vật VHR Connect: Talent Sourcer cầm kính lúp, HR Freelancer với laptop và Recruiter giơ ngón cái" width="1400" height="922" fetchpriority="high">
     </div>
   </div>
 </section>
 
-<section class="section section-about" id="about">
-  <div class="container">
-    <div class="section-label"><span>01</span> Về VHR Connect</div>
-    <div class="about-grid">
-      <div class="about-main">
-        <h2>Nền tảng kết nối <span class="text-orange">chuyên biệt</span> cho ngành Nhân sự</h2>
-        <p>VHR Connect ra đời với sứ mệnh xây dựng một mạng lưới chuyên nghiệp, nơi những người làm nghề nhân sự có thể kết nối, chia sẻ kiến thức và tiếp cận các cơ hội nghề nghiệp phù hợp nhất.</p>
-        <p>Chúng tôi tin rằng mỗi chuyên gia nhân sự đều xứng đáng có một nền tảng riêng — không chỉ để tìm việc, mà còn để phát triển sự nghiệp lâu dài.</p>
-      </div>
-      <div class="about-features">
-        <div class="feature-item">
-          <div class="feature-icon">
-            <svg viewBox="0 0 64 64" width="40" height="40" fill="none" stroke="#0B1F44" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="23" width="32" height="18" rx="9"/><path d="M27 32a9 9 0 0 1 9-9h14a9 9 0 0 1 0 18H36" stroke="#FF6A00"/></svg>
-          </div>
-          <div>
-            <strong>Kết nối chuyên sâu</strong>
-            <p>Mạng lưới dành riêng cho HR, không pha tạp với các ngành khác.</p>
-          </div>
-        </div>
-        <div class="feature-item">
-          <div class="feature-icon">
-            <svg viewBox="0 0 64 64" width="40" height="40" fill="none" stroke="#0B1F44" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 10h38a6 6 0 0 1 6 6v22a6 6 0 0 1-6 6H31L19 55V44h-6a6 6 0 0 1-6-6V16a6 6 0 0 1 6-6z"/><g stroke="none" fill="#FF6A00"><circle cx="20" cy="27" r="3.8"/><circle cx="32" cy="27" r="3.8"/><circle cx="44" cy="27" r="3.8"/></g></svg>
-          </div>
-          <div>
-            <strong>Chia sẻ kiến thức</strong>
-            <p>Học hỏi từ cộng đồng HR giàu kinh nghiệm trên khắp Việt Nam.</p>
-          </div>
-        </div>
-        <div class="feature-item">
-          <div class="feature-icon">
-            <svg viewBox="0 0 64 64" width="40" height="40" fill="none" stroke="#0B1F44" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 37l-6 20 16-8 16 8-6-20"/><circle cx="32" cy="23" r="17"/><path d="M32 13l3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2 1.2-6.8-5-4.9 6.9-1z" fill="#FF6A00" stroke-width="2"/></svg>
-          </div>
-          <div>
-            <strong>Cơ hội thực chiến</strong>
-            <p>Tiếp cận dự án tuyển dụng và vị trí HR từ doanh nghiệp hàng đầu.</p>
-          </div>
-        </div>
-      </div>
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Tuyển dụng</span><span>Tìm ứng viên</span><span>Kết nối</span><span>Chia sẻ</span><span>Học hỏi</span><span>Sự kiện</span><span>Phát triển</span><span>Cơ hội</span>
+    <span>Tuyển dụng</span><span>Tìm ứng viên</span><span>Kết nối</span><span>Chia sẻ</span><span>Học hỏi</span><span>Sự kiện</span><span>Phát triển</span><span>Cơ hội</span>
+  </div>
+</div>
+
+<section class="section about" id="about">
+  <div class="container about-grid">
+    <div class="about-art">
+      <img src="img/team-2.webp" alt="Nhóm ba nhân vật VHR Connect đứng cạnh nhau" width="1200" height="799" loading="lazy">
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow"><b>01</b> Về VHR Connect</p>
+      <h2 class="title">Một mạng lưới, <span class="hl">cùng đi lên</span></h2>
+      <p class="lead">Biểu tượng VHR Connect là hai người tựa vào nhau. Chúng tôi xây một cộng đồng như thế: người làm nhân sự kết nối với nhau, chia sẻ nghề và mở ra cơ hội cho nhau.</p>
+      <ul class="pillars">
+        <li><span class="tile"><svg class="ico"><use href="#i-ket-noi"/></svg></span><div><strong>Kết nối đúng người</strong><p>Mạng lưới chỉ dành cho dân HR, không lẫn với ngành khác.</p></div></li>
+        <li><span class="tile"><svg class="ico"><use href="#i-chia-se"/></svg></span><div><strong>Chia sẻ thực chiến</strong><p>Kinh nghiệm tuyển dụng, sourcing, phỏng vấn từ người trong nghề.</p></div></li>
+        <li><span class="tile"><svg class="ico"><use href="#i-co-hoi"/></svg></span><div><strong>Cơ hội rõ ràng</strong><p>Dự án và vị trí HR từ doanh nghiệp, đến thẳng cộng đồng.</p></div></li>
+      </ul>
     </div>
   </div>
 </section>
 
-<section class="section section-audience" id="audience">
+<section class="section audience" id="audience">
   <div class="container">
-    <div class="section-label"><span>02</span> Dành cho ai</div>
-    <h2 class="section-title">Bạn thuộc nhóm nào?</h2>
-    <p class="section-subtitle">VHR Connect phục vụ ba nhóm chuyên gia cốt lõi trong ngành nhân sự</p>
-    <div class="audience-grid">
-      <div class="audience-card">
-        <div class="card-icon">
-          <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#0B1F44" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="12" width="40" height="29" rx="4"/><path d="M4 50h56l-3 5H7z"/><path d="M32 33.500s-9-5.200-9-10.800a4.700 4.700 0 0 1 9-2 4.700 4.700 0 0 1 9 2c0 5.600-9 10.800-9 10.800z" fill="#FF6A00" stroke-width="2.500"/></svg>
+    <div class="head">
+      <p class="eyebrow"><b>02</b> Dành cho ai</p>
+      <h2 class="title">Ba vai trò, <span class="hl">một cộng đồng</span></h2>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="card-art art-blue">
+          <img src="img/freelancer.webp" alt="HR Freelancer vẫy tay chào" width="720" height="846" loading="lazy">
+          <img class="alt" src="img/freelancer-hover.webp" alt="" width="720" height="1072" loading="lazy">
         </div>
-        <h3>HR Freelancer</h3>
-        <p>Chuyên gia nhân sự tự do, linh hoạt nhận dự án tuyển dụng và tư vấn HR cho nhiều doanh nghiệp cùng lúc.</p>
-        <ul class="card-benefits">
-          <li>Nhận dự án tuyển dụng phù hợp</li>
-          <li>Xây dựng thương hiệu cá nhân</li>
-          <li>Mở rộng mạng lưới khách hàng</li>
+        <div class="card-body">
+          <span class="tile tile-sm"><svg class="ico"><use href="#i-freelancer"/></svg></span>
+          <h3>HR Freelancer</h3>
+          <p>Làm nhân sự tự do, nhận dự án tuyển dụng và tư vấn HR cho nhiều doanh nghiệp.</p>
+          <ul class="ticks"><li>Dự án tuyển dụng phù hợp</li><li>Xây dựng thương hiệu cá nhân</li><li>Mở rộng tệp khách hàng</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-art art-orange">
+          <img src="img/recruiter.webp" alt="Recruiter giới thiệu với cử chỉ mời gọi" width="720" height="765" loading="lazy">
+          <img class="alt" src="img/recruiter-hover.webp" alt="" width="720" height="840" loading="lazy">
+        </div>
+        <div class="card-body">
+          <span class="tile tile-sm"><svg class="ico"><use href="#i-tuyen-dung"/></svg></span>
+          <h3>Recruiter</h3>
+          <p>Chuyên viên tuyển dụng cần nguồn ứng viên chất lượng và đối tác doanh nghiệp tin cậy.</p>
+          <ul class="ticks"><li>Nguồn ứng viên chất lượng</li><li>Hợp tác với doanh nghiệp uy tín</li><li>Nâng nghề tuyển dụng</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-art art-cream">
+          <img src="img/sourcer.webp" alt="Talent Sourcer đang tìm kiếm ứng viên" width="720" height="871" loading="lazy">
+          <img class="alt" src="img/sourcer-hover.webp" alt="" width="720" height="864" loading="lazy">
+        </div>
+        <div class="card-body">
+          <span class="tile tile-sm"><svg class="ico"><use href="#i-tim-ung-vien"/></svg></span>
+          <h3>Talent Sourcer</h3>
+          <p>Người săn nhân tài, tìm và kết nối ứng viên tiềm năng với đúng vị trí.</p>
+          <ul class="ticks"><li>Công cụ và mẹo sourcing</li><li>Mạng lưới ứng viên rộng</li><li>Cộng đồng sourcer cùng chí hướng</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section opps" id="opportunities">
+  <div class="container">
+    <div class="head">
+      <p class="eyebrow eyebrow-dark"><b>03</b> Cơ hội</p>
+      <h2 class="title title-light">Cơ hội đến từ <span class="hl">cộng đồng</span></h2>
+    </div>
+    <div class="bento">
+      <article class="tile-big big-blue">
+        <div><h3>Dự án tuyển dụng</h3><p>Nhận dự án từ doanh nghiệp đối tác, quy trình và quyền lợi rõ ràng.</p></div>
+        <img src="img/project.webp" alt="Recruiter đang xem hồ sơ ứng viên" width="720" height="932" loading="lazy">
+      </article>
+      <article class="tile-big big-cream">
+        <div><h3>Phát triển sự nghiệp</h3><p>Nâng kỹ năng qua chia sẻ, mentoring và tài liệu chuyên ngành.</p></div>
+        <img src="img/growth.webp" alt="HR Freelancer đang soạn thảo" width="720" height="833" loading="lazy">
+      </article>
+      <article class="tile-small"><span class="tile"><svg class="ico"><use href="#i-su-kien"/></svg></span><h3>Sự kiện networking</h3><p>Meetup, hội thảo, workshop cho người làm nghề.</p></article>
+      <article class="tile-small"><span class="tile"><svg class="ico"><use href="#i-hoc-hoi"/></svg></span><h3>Học hỏi &amp; chia sẻ</h3><p>Kinh nghiệm thực chiến từ đồng nghiệp đi trước.</p></article>
+      <article class="tile-small"><span class="tile"><svg class="ico"><use href="#i-doanh-nghiep"/></svg></span><h3>Hợp tác doanh nghiệp</h3><p>Làm việc trực tiếp với doanh nghiệp đang tuyển.</p></article>
+      <article class="tile-small"><span class="tile"><svg class="ico"><use href="#i-cong-dong"/></svg></span><h3>Cộng đồng HR</h3><p>Luôn có người hỗ trợ khi bạn cần.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="contact-card">
+      <div class="contact-copy">
+        <p class="eyebrow"><b>04</b> Liên hệ</p>
+        <h2 class="title">Cùng xây mạng lưới <span class="hl">nhân sự</span></h2>
+        <p class="lead">Bạn muốn tham gia, hợp tác hay đăng dự án tuyển dụng? Nhắn cho chúng tôi qua một trong các kênh dưới đây.</p>
+        <ul class="channels">
+          <li><a href="mailto:contact@vhrconnect.co"><svg class="ico-sm"><use href="#i-mail"/></svg><span><small>Email</small>contact@vhrconnect.co</span><svg class="ico-sm go"><use href="#i-arrow"/></svg></a></li>
+          <li><a href="https://vhrconnect.co"><svg class="ico-sm"><use href="#i-globe"/></svg><span><small>Website</small>vhrconnect.co</span><svg class="ico-sm go"><use href="#i-arrow"/></svg></a></li>
+          <li><div class="soon"><svg class="ico-sm"><use href="#i-linkedin"/></svg><span><small>LinkedIn <em>Sắp ra mắt</em></small>VHR Connect</span></div></li>
+          <li><div class="soon"><svg class="ico-sm"><use href="#i-chat"/></svg><span><small>Zalo <em>Sắp ra mắt</em></small>VHR Connect</span></div></li>
         </ul>
       </div>
-      <div class="audience-card card-featured">
-        <div class="card-icon">
-          <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#0B1F44" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="27" cy="27" r="19"/><path d="M41 41l15 15"/><circle cx="27" cy="19.5" r="4.8" fill="#FF6A00"/><path d="M17 37.500a10 9 0 0 1 20 0"/></svg>
-        </div>
-        <h3>Recruiter</h3>
-        <p>Nhà tuyển dụng chuyên nghiệp, đang tìm kiếm nguồn ứng viên chất lượng và cơ hội hợp tác với doanh nghiệp.</p>
-        <ul class="card-benefits">
-          <li>Tiếp cận ứng viên chất lượng cao</li>
-          <li>Hợp tác với doanh nghiệp uy tín</li>
-          <li>Nâng cao năng lực tuyển dụng</li>
-        </ul>
+      <div class="contact-art">
+        <img src="img/contact.webp" alt="HR Freelancer đang gọi điện" width="800" height="1051" loading="lazy">
       </div>
-      <div class="audience-card">
-        <div class="card-icon">
-          <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#0B1F44" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 7h22l13 13v32a5 5 0 0 1-5 5H16a5 5 0 0 1-5-5V12a5 5 0 0 1 5-5z"/><path d="M38 7v13h13M20 46h22"/><circle cx="25" cy="22" r="4.5" fill="#FF6A00"/><path d="M16.500 38a8.500 7.500 0 0 1 17 0"/></svg>
-        </div>
-        <h3>Talent Sourcer</h3>
-        <p>Chuyên gia tìm nguồn nhân tài, khai thác và kết nối ứng viên tiềm năng với các vị trí phù hợp.</p>
-        <ul class="card-benefits">
-          <li>Công cụ sourcing hiệu quả</li>
-          <li>Cơ sở dữ liệu ứng viên rộng</li>
-          <li>Kết nối với cộng đồng sourcer</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section section-opportunities" id="opportunities">
-  <div class="container">
-    <div class="section-label"><span>03</span> Cơ hội</div>
-    <h2 class="section-title">Khám phá cơ hội tại VHR Connect</h2>
-    <p class="section-subtitle">Đa dạng cơ hội dành cho mọi chuyên gia nhân sự, từ dự án ngắn hạn đến vị trí dài hạn</p>
-    <div class="opps-grid">
-      <div class="opp-card">
-        <div class="opp-icon">
-          <svg viewBox="0 0 64 64" width="40" height="40" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="20" width="50" height="34" rx="6"/><path d="M23 20v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4M7 35h18M39 35h18"/><rect x="25" y="30" width="14" height="10" rx="3" fill="#FF6A00"/></svg>
-        </div>
-        <h3>Dự án tuyển dụng</h3>
-        <p>Nhận các dự án tuyển dụng từ doanh nghiệp đối tác, với mức hoa hồng hấp dẫn và quy trình rõ ràng.</p>
-      </div>
-      <div class="opp-card">
-        <div class="opp-icon">
-          <svg viewBox="0 0 64 64" width="40" height="40" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 57h52"/><rect x="11" y="41" width="10" height="16" rx="2"/><rect x="27" y="31" width="10" height="26" rx="2"/><rect x="43" y="22" width="10" height="35" rx="2" fill="#FF6A00"/><path d="M9 27L26 14l8 5L48 7M39 6h10v10"/></svg>
-        </div>
-        <h3>Phát triển sự nghiệp</h3>
-        <p>Nâng cao kỹ năng qua các chương trình đào tạo, mentoring và sự kiện chuyên ngành.</p>
-      </div>
-      <div class="opp-card">
-        <div class="opp-icon">
-          <svg viewBox="0 0 64 64" width="40" height="40" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="13" width="48" height="43" rx="6"/><path d="M8 27h48M21 7v11M43 7v11"/><rect x="33" y="36" width="13" height="11" rx="2.5" fill="#FF6A00"/><path d="M19 37h5M19 46h5"/></svg>
-        </div>
-        <h3>Sự kiện networking</h3>
-        <p>Tham gia các buổi meetup, hội thảo và workshop để mở rộng mạng lưới quan hệ.</p>
-      </div>
-      <div class="opp-card">
-        <div class="opp-icon">
-          <svg viewBox="0 0 64 64" width="40" height="40" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M32 12L4 25l28 13 28-13z" fill="#FF6A00"/><path d="M15 31v13c0 5 8 9 17 9s17-4 17-9V31M60 25v16"/></svg>
-        </div>
-        <h3>Học hỏi & Chia sẻ</h3>
-        <p>Truy cập kho tài liệu chuyên ngành và chia sẻ kinh nghiệm thực chiến với cộng đồng.</p>
-      </div>
-      <div class="opp-card">
-        <div class="opp-icon">
-          <svg viewBox="0 0 64 64" width="40" height="40" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 56h52M12 56V14a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v42M36 28h12a4 4 0 0 1 4 4v24M20 20h8M20 30h8M44 38v0M44 47v0"/><path d="M19 56V43a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v13z" fill="#FF6A00"/></svg>
-        </div>
-        <h3>Hợp tác doanh nghiệp</h3>
-        <p>Kết nối trực tiếp với doanh nghiệp đang tìm kiếm đối tác tuyển dụng đáng tin cậy.</p>
-      </div>
-      <div class="opp-card">
-        <div class="opp-icon">
-          <svg viewBox="0 0 64 64" width="40" height="40" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="20" r="8" fill="#FF6A00"/><path d="M18 52v-5a14 14 0 0 1 28 0v5z"/><circle cx="12" cy="27" r="5.5"/><path d="M4 50v-3a9 9 0 0 1 9-9"/><circle cx="52" cy="27" r="5.5"/><path d="M60 50v-3a9 9 0 0 0-9-9"/></svg>
-        </div>
-        <h3>Cộng đồng HR</h3>
-        <p>Gia nhập cộng đồng HR lớn nhất, nơi bạn luôn được hỗ trợ và cùng phát triển.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section section-contact" id="contact">
-  <div class="container">
-    <div class="section-label"><span>04</span> Liên hệ</div>
-    <h2 class="section-title">Kết nối với chúng tôi</h2>
-    <p class="section-subtitle">Bạn có câu hỏi hoặc muốn hợp tác? Hãy liên hệ qua các kênh dưới đây</p>
-    <div class="contact-grid">
-      <a href="mailto:contact@vhrconnect.co" class="contact-card">
-        <div class="contact-icon">
-          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#FF6A00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M22 7l-10 7L2 7"/></svg>
-        </div>
-        <strong>Email</strong>
-        <span>contact@vhrconnect.co</span>
-      </a>
-      <a href="https://vhrconnect.co" class="contact-card" target="_blank" rel="noopener">
-        <div class="contact-icon">
-          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#FF6A00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-        </div>
-        <strong>Website</strong>
-        <span>vhrconnect.co</span>
-      </a>
-      <a href="#" class="contact-card">
-        <div class="contact-icon">
-          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#FF6A00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-        </div>
-        <strong>LinkedIn</strong>
-        <span>VHR Connect</span>
-      </a>
-      <a href="#" class="contact-card">
-        <div class="contact-icon">
-          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#FF6A00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-        </div>
-        <strong>Zalo</strong>
-        <span>VHR Connect</span>
-      </a>
     </div>
   </div>
 </section>
 
 </main>
 
+<svg class="wave" viewBox="0 0 1920 360" preserveAspectRatio="none" aria-hidden="true"><path d="M576 360C1113.6 338.4 1267.2 0 1920 0V360Z" fill="#FF6A00"/><path d="M0 144C499.2 79.2 729.6 360 1190.4 306S1689.6 100.8 1920 36V360H0Z" fill="#0B1F44"/></svg>
+
 <footer class="footer">
-  <div class="container footer-inner">
+  <div class="container footer-grid">
     <div class="footer-brand">
-      <svg viewBox="-32 -55.5 903.16 182.5" xmlns="http://www.w3.org/2000/svg" class="footer-logo-svg"><path d="M-5.84 27.99C3.31 30.04 6.96 34.79 8.71 38.85C10.46 42.92 11.58 47.29 14.08 53.25C16.59 59.21 20.16 66.55 25.81 73.79C31.46 81.03 39.39 88.06 49.4 92.16C59.42 96.26 71.02 97.23 83.9 95A1 1 0 0 0 84.1 93C72.18 88.37 65.22 81.98 60.71 75.95C56.19 69.92 53.63 64.06 50.61 57.83C47.59 51.59 44.31 44.89 39.58 38.42C34.85 31.94 28.36 25.5 19.9 22.56C11.44 19.61 2.29 21.16 -6.16 26.01A1 1 0 0 0 -5.84 27.99Z" fill="#fff"/><path d="M72.46 81.14C75.69 74.84 78.37 68.48 80.79 62.38C83.22 56.27 85.39 50.41 87.57 44.96C89.75 39.51 91.91 34.47 94.53 29.68C97.14 24.9 100.22 20.31 104.82 15.89C109.42 11.46 115.63 7.25 124.11 3.99A1 1 0 0 0 123.89 2.01C116.53 1 109.62 1.01 103.08 2.12C96.54 3.23 90.4 5.46 84.88 8.62C79.35 11.77 74.47 15.82 70.28 20.33C66.08 24.84 62.56 29.79 59.55 34.84C56.54 39.89 54.03 45.04 51.8 50.06C53.34 53.09 54.95 56.57 56.53 59.9C58.1 63.22 59.62 66.39 61.57 69.62C63.53 72.84 65.95 76.16 69.61 79.45Z" fill="#fff"/><path d="M7.5 4A12.5 12.5 0 1 1 32.5 4A12.5 12.5 0 1 1 7.5 4Z" fill="#fff"/><path d="M77.5 -18A12.5 12.5 0 1 1 102.5 -18A12.5 12.5 0 1 1 77.5 -18Z" fill="#fff"/><path d="M190.29 100L190.29 66.86L157.6 66.86L157.6 100L133.54 100L133.54 15L157.6 15L157.6 46.89L190.29 46.89L190.29 15L214.35 15L214.35 100L190.29 100ZM228.41 100L228.41 15L266.35 15Q284.99 15 295.01 23.41Q305.02 31.83 305.02 46.42Q305.02 56.06 300.41 63.04Q296.08 69.6 288.31 73.27L306.73 100L280.95 100L265.54 77.42L252.47 77.42L252.47 100L228.41 100ZM252.47 58.86L265.78 58.86Q273.31 58.86 277.03 55.55Q280.75 52.24 280.75 46.42Q280.75 40.56 277.03 37.27Q273.31 33.97 265.78 33.97L252.47 33.97L252.47 58.86Z" fill="#fff"/><path d="M386.5 101.2Q376.72 101.2 368.41 97.98Q360.1 94.77 353.99 88.87Q347.88 82.97 344.46 75Q341.05 67.02 341.05 57.5Q341.05 47.98 344.46 40Q347.88 32.03 354.04 26.13Q360.21 20.23 368.52 17.02Q376.83 13.8 386.61 13.8Q397 13.8 405.65 17.38Q414.3 20.95 420.19 27.94L410.03 37.64Q405.42 32.59 399.7 30.09Q393.98 27.58 387.32 27.58Q380.72 27.58 375.17 29.78Q369.62 31.97 365.53 35.98Q361.44 39.99 359.19 45.47Q356.94 50.95 356.94 57.5Q356.94 64.05 359.19 69.53Q361.44 75.01 365.53 79.02Q369.62 83.03 375.17 85.22Q380.72 87.42 387.32 87.42Q393.98 87.42 399.7 84.91Q405.42 82.41 410.03 77.25L420.19 86.95Q414.3 93.92 405.65 97.56Q397 101.2 386.5 101.2ZM459.07 100.79Q449.09 100.79 441.29 96.52Q433.48 92.24 428.98 84.72Q424.47 77.19 424.47 67.56Q424.47 57.81 429 50.35Q433.52 42.9 441.28 38.63Q449.05 34.37 459.07 34.37Q469.09 34.37 476.92 38.63Q484.75 42.88 489.21 50.33Q493.67 57.78 493.67 67.56Q493.67 77.23 489.22 84.74Q484.78 92.24 476.91 96.52Q469.04 100.79 459.07 100.79ZM459.07 87.88Q464.64 87.88 468.97 85.42Q473.31 82.96 475.82 78.34Q478.34 73.73 478.34 67.56Q478.34 61.3 475.82 56.75Q473.31 52.21 468.97 49.75Q464.64 47.29 459.12 47.29Q453.6 47.29 449.27 49.75Q444.94 52.21 442.37 56.75Q439.8 61.3 439.8 67.56Q439.8 73.73 442.37 78.34Q444.94 82.96 449.26 85.42Q453.59 87.88 459.07 87.88ZM505.22 100L505.22 35.16L519.7 35.16L519.7 43.48Q522.64 39.95 526.99 37.71Q533.5 34.37 541.95 34.37Q549.81 34.37 555.9 37.42Q561.99 40.46 565.52 46.75Q569.05 53.05 569.05 62.85L569.05 100L553.87 100L553.87 64.84Q553.87 56.22 549.83 51.97Q545.8 47.72 538.44 47.72Q533.11 47.72 528.99 49.89Q524.88 52.07 522.64 56.35Q520.4 60.64 520.4 67.21L520.4 100L505.22 100ZM585.4 100L585.4 35.16L599.87 35.16L599.87 43.48Q602.82 39.95 607.17 37.71Q613.68 34.37 622.13 34.37Q629.99 34.37 636.08 37.42Q642.17 40.46 645.7 46.75Q649.23 53.05 649.23 62.85L649.23 100L634.05 100L634.05 64.84Q634.05 56.22 630.01 51.97Q625.97 47.72 618.62 47.72Q613.29 47.72 609.17 49.89Q605.06 52.07 602.82 56.35Q600.58 60.64 600.58 67.21L600.58 100L585.4 100ZM696.01 100.79Q685.24 100.79 677.15 96.51Q669.05 92.23 664.6 84.71Q660.15 77.2 660.15 67.57Q660.15 57.92 664.49 50.41Q668.82 42.9 676.43 38.64Q684.04 34.37 693.67 34.37Q703.19 34.37 710.61 38.52Q718.03 42.67 722.27 50.22Q726.52 57.76 726.52 68Q726.52 68.93 726.45 70.16Q726.38 71.39 726.26 72.42L675.4 72.42Q676.02 75.8 677.69 78.62Q680.34 83.08 685.19 85.55Q690.04 88.02 696.44 88.02Q701.9 88.02 706.25 86.28Q710.6 84.53 713.98 80.94L722.18 90.32Q717.74 95.43 711.11 98.11Q704.49 100.79 696.01 100.79ZM675.28 62.36L712.1 62.36Q711.65 58.72 709.96 55.72Q707.56 51.46 703.39 49.04Q699.22 46.62 693.7 46.62Q688.19 46.62 683.95 49.04Q679.72 51.46 677.38 55.77Q675.78 58.72 675.28 62.36ZM767.78 100.79Q757.63 100.79 749.67 96.53Q741.7 92.26 737.19 84.75Q732.68 77.23 732.68 67.57Q732.68 57.81 737.19 50.36Q741.7 42.9 749.67 38.64Q757.63 34.37 767.78 34.37Q777.28 34.37 784.52 38.22Q791.77 42.07 795.47 49.5L783.84 56.35Q780.93 51.73 776.74 49.51Q772.55 47.29 767.66 47.29Q762.08 47.29 757.62 49.75Q753.16 52.21 750.59 56.75Q748.01 61.3 748.01 67.57Q748.01 73.85 750.59 78.4Q753.16 82.96 757.62 85.42Q762.08 87.88 767.66 87.88Q772.55 87.88 776.74 85.71Q780.93 83.54 783.84 78.82L795.47 85.67Q791.77 92.99 784.52 96.89Q777.28 100.79 767.78 100.79ZM829.99 100.79Q819.34 100.79 813.49 95.28Q807.63 89.78 807.63 79.01L807.63 47.27L797.05 47.27L797.05 35.16L807.63 35.16L807.63 20.86L822.81 20.86L822.81 35.16L840.22 35.16L840.22 47.27L822.81 47.27L822.81 78.67Q822.81 83.29 825.19 85.83Q827.57 88.38 831.9 88.38Q836.9 88.38 840.32 85.71L844.65 96.53Q841.92 98.67 838.01 99.73Q834.11 100.79 829.99 100.79Z" fill="#fff"/></svg>
-      <p>Mạng lưới Nhân sự & Cơ hội nghề nghiệp</p>
+      <img src="img/logo-white.svg" alt="VHR Connect" width="170" height="34" loading="lazy">
+      <p>Mạng lưới Nhân sự &amp; Cơ hội nghề nghiệp</p>
     </div>
-    <div class="footer-links">
+    <nav class="footer-nav" aria-label="Liên kết cuối trang">
       <a href="#about">Về VHR Connect</a>
       <a href="#audience">Dành cho ai</a>
       <a href="#opportunities">Cơ hội</a>
       <a href="#contact">Liên hệ</a>
-    </div>
+    </nav>
     <div class="footer-contact">
       <a href="mailto:contact@vhrconnect.co">contact@vhrconnect.co</a>
-      <a href="https://vhrconnect.co" target="_blank" rel="noopener">vhrconnect.co</a>
+      <a href="https://vhrconnect.co">vhrconnect.co</a>
     </div>
   </div>
-  <div class="footer-bottom">
-    <div class="container">&copy; 2024 VHR Connect. All rights reserved.</div>
-  </div>
+  <p class="container copyright">&copy; 2026 VHR Connect</p>
 </footer>
 
 <script>
 (function(){
-  var toggle=document.getElementById('mobile-toggle'),nav=document.getElementById('nav'),header=document.getElementById('header');
-  toggle.addEventListener('click',function(){nav.classList.toggle('open');toggle.classList.toggle('active')});
-  nav.querySelectorAll('.nav-link').forEach(function(l){l.addEventListener('click',function(){nav.classList.remove('open');toggle.classList.remove('active')})});
-  document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=document.querySelector(this.getAttribute('href'));if(t)t.scrollIntoView({behavior:'smooth',block:'start'})})});
-  window.addEventListener('scroll',function(){header.classList.toggle('scrolled',window.scrollY>50)},{passive:true});
-  var els=document.querySelectorAll('.section-label,.section-title,.section-subtitle,.about-main,.feature-item,.audience-card,.opp-card,.contact-card,.footer-inner');
-  if('IntersectionObserver'in window){els.forEach(function(el){var sib=Array.prototype.indexOf.call(el.parentNode.children,el);el.style.setProperty('--d',(sib%6)*0.1+'s');el.classList.add('reveal')});var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('revealed');obs.unobserve(e.target)}})},{threshold:0.12});els.forEach(function(el){obs.observe(el)})}
-  var icon=document.querySelector('.hero-icon-big');
-  if(icon&&matchMedia('(hover:hover)').matches){document.querySelector('.hero').addEventListener('mousemove',function(e){var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;icon.style.setProperty('--rx',x*16+'deg');icon.style.setProperty('--ry',-y*16+'deg')})}
+  var header=document.getElementById('header'),nav=document.getElementById('nav'),btn=document.getElementById('menu-btn');
+  function setMenu(open){document.body.classList.toggle('menu-open',open);btn.setAttribute('aria-expanded',open)}
+  btn.addEventListener('click',function(){setMenu(!document.body.classList.contains('menu-open'))});
+  nav.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+  function onScroll(){header.classList.toggle('scrolled',scrollY>8)}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  if(!('IntersectionObserver'in window))return;
+  var els=document.querySelectorAll('.about-art,.about-copy>*,.head,.card,.tile-big,.tile-small,.contact-card');
+  var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(el){var i=Array.prototype.indexOf.call(el.parentNode.children,el);el.style.setProperty('--d',(i%4)*.09+'s');el.classList.add('reveal');io.observe(el)});
 })();
 </script>
 </body>
